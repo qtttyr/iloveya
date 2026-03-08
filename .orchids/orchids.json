@@ -1,0 +1,7 @@
+{
+  "projectId": "3b014ba3-4fd2-4bfc-8b11-99d1f24ad268",
+  "createdAt": 1772807318088,
+  "version": "1.0",
+  "startupCommands": ["npx vite --port 5173"],
+  "templateId": "any"
+}
